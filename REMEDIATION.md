@@ -18,7 +18,6 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 ## `/`
 
 - [x] `color-contrast`: button `.btn-769-12` (`#ROW_0_769_1_18 button.btn`). a11y, lighthouse. Fixed 2026-12-03: per-button Custom style #A35A00, white text
-- [ ] `frame-title`: `#COL_1_401 > iframe` has no title. a11y, lighthouse
 - [ ] `image-size-responsive`: `img#SM_paragraph_l2_i1` served too small. lighthouse
 - [ ] `crawlable-anchors`: `#simple-sm-739 > a.mSButtons` can't be followed by search engines. lighthouse
 

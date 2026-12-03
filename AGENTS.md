@@ -18,3 +18,16 @@ After every test run, update `REMEDIATION.md` so it matches that run's failures.
 - On each run, a failure already in `REPORTED.md` stays there and is left out of `REMEDIATION.md`. Tick it in `REPORTED.md` once it passes.
 
 The run is done when every failure in the output has a line in `REMEDIATION.md` or `REPORTED.md`.
+
+## Running tests
+
+- One page: `npx playwright test --project=dev -g " /contact.html (has|Lighthouse)"` (home page: `" / (has|Lighthouse)"`). A filter starting with `^/` matches nothing, because Playwright matches against the full title, file path included.
+- The GitHub Actions workflow is disabled on GitHub (`gh workflow disable playwright.yml`, 2026-12-03); the file is unchanged. Run tests locally. Re-enable with `gh workflow enable playwright.yml` when the user asks.
+
+## Working through remediation
+
+The dev site runs on Orthodox Web Solutions (OWS) Site Manager. Work one todo at a time: present one item, say where it lives in Site Manager, wait for the user to change it, re-run that page's tests, tick it, then offer the next.
+
+- Look things up in the OWS knowledgebase (https://accounts.orthodoxws.com/knowledgebase) and the Site Manager at `https://dev.saintpeterandpaul.org/admin/`. Navigate and read only; the user makes the changes.
+- Many failures come from native OWS components with no setting to fix them. The user reports those through the dev site's Design notes widget; draft the note (rule id, WCAG reference, current markup, requested markup), then move the item to `REPORTED.md` once they confirm it's posted.
+- OWS resizes images to exactly their display size (1× only), so `image-size-responsive` can't be fixed by changing an image's size or percentage. Already reported.

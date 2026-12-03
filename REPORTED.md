@@ -1,0 +1,42 @@
+# Reported
+
+Issues in native OWS components, reported to OWS through the dev site's design notes. Same structure as `REMEDIATION.md`; items stay here until a test run shows them passing.
+
+## Layout (shared across pages)
+
+None reported.
+
+## `/`
+
+- [ ] `link-name`: slideshow icons `.mSIcon.mSLink` (slides 1–5) have no text. a11y, lighthouse. Reported 2026-12-03: native component; anchor can't hold descriptive text
+- [ ] `label`: newsletter fields `input[name="name"]`, `input[name="email"]` have no label. a11y, lighthouse. Reported 2026-12-03: native form: no `<label for>`, table layout
+- [ ] `heading-order`: slideshow `li.slide h3.SM_h` skips a level. lighthouse. Reported 2026-12-03: same component
+
+## `/bulletin.html`
+
+None reported.
+
+## `/calendar.html`
+
+None reported.
+
+## `/contact.html`
+
+- [ ] `label`: `input[name="email"]`, `input[name="subject"]`, `textarea[name="comments"]` have no label. a11y, lighthouse. Reported 2026-12-03: native form: no `<label for>`, table layout
+- [ ] `select-name`: `select.form-control` has no name. a11y, lighthouse. Reported 2026-12-03: same native form
+
+## `/donate.html`
+
+None reported.
+
+## `/visit.html`
+
+None reported.
+
+## `/virtual_tour.html`
+
+None reported.
+
+## `/news/`
+
+None reported.

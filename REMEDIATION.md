@@ -1,6 +1,6 @@
 # Remediation
 
-Last run: 2026-12-03. Live site (saintpeterandpaul.org): redirects pass. Dev site (dev.saintpeterandpaul.org): a11y and Lighthouse fail on all 8 pages.
+Last run: 2026-12-03 3:49 PM. Live site (saintpeterandpaul.org): redirects pass. Dev site (dev.saintpeterandpaul.org): a11y and Lighthouse fail on all 8 pages.
 
 Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on more than one page is under Layout. Issues reported to OWS (native components) are tracked in `REPORTED.md`.
 
@@ -12,7 +12,7 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 - [ ] `color-contrast` + `target-size`: calendar popover links `a.calendar-popover-trigger` (`a[data-popover-id="tt_*"]`) are low contrast and under 24px. a11y, lighthouse. `/` (contrast and size), `/calendar.html` (size)
 - [ ] `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`
 - [ ] `third-party-cookies`, `errors-in-console`, `inspector-issues`: Google reCAPTCHA (`google.com/recaptcha/api2/anchor`) and console errors. lighthouse. `/`, `/contact.html`
-- [ ] `first-contentful-paint`, `largest-contentful-paint`, `speed-index`: slow paint (performance 57–76). lighthouse. All 8 pages. Page-level timings; see the attached Lighthouse HTML report.
+- [ ] `first-contentful-paint`, `largest-contentful-paint`, `speed-index`: slow paint (performance 57–73). lighthouse. All 8 pages. Page-level timings; see the attached Lighthouse HTML report.
 - [ ] `agent-accessibility-tree`: clears once the `link-name`, `label`, `select-name`, `aria-*` and `button-name` items are fixed. lighthouse. All pages except `/virtual_tour.html`
 
 ## `/`
@@ -36,7 +36,7 @@ Only layout issues.
 
 ## `/donate.html`
 
-- [ ] `color-contrast`: `.tithely-give-btn`. a11y
+- [x] `color-contrast`: `.tithely-give-btn`. a11y. Passes as of 2026-12-03 3:49 PM run
 
 ## `/visit.html`
 

@@ -18,7 +18,6 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 ## `/`
 
 - [x] `color-contrast`: button `.btn-769-12` (`#ROW_0_769_1_18 button.btn`). a11y, lighthouse. Fixed 2026-12-03: per-button Custom style #A35A00, white text
-- [ ] `image-size-responsive`: `img#SM_paragraph_l2_i1` served too small. lighthouse
 - [ ] `crawlable-anchors`: `#simple-sm-739 > a.mSButtons` can't be followed by search engines. lighthouse
 
 ## `/bulletin.html`
@@ -31,7 +30,6 @@ Only layout issues.
 - [ ] `aria-required-children`: `nav.ec-view-selector` is missing required children. a11y, lighthouse
 - [ ] `button-name`: search button `.input-group-append > button.btn-outline-secondary` has no name. a11y, lighthouse
 - [ ] `target-size`: nav controls `.ec-nav-controls > a.btn` are under 24px. lighthouse
-- [ ] `image-size-responsive`: `img.ec_fasting-icon` served too small. lighthouse
 
 ## `/contact.html`
 
@@ -45,7 +43,6 @@ Only layout issues.
 
 - [ ] `link-name`: map link `a[href$="#map_26"]` has no text. a11y
 - [ ] `image-alt`: `a[href$="#map_26"] > img` has no alt text. a11y, lighthouse (SEO)
-- [ ] `image-size-responsive`: `div > div > div > img` served too small. lighthouse
 
 ## `/virtual_tour.html`
 

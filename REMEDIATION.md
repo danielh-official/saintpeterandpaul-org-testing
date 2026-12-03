@@ -7,7 +7,6 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 ## Layout (shared across pages)
 
 - [x] `link-name`: empty link `#SM_mirror_related_div > a[href="https://Facebook.com"]`, from the "Facebook.com" entry in Administration → Configuration → Mirror/Related Sites. a11y, lighthouse. All pages except `/virtual_tour.html`
-- [ ] `link-name`: footer social icons (Facebook, Instagram) `#COL_72_792_0_1 a.no-style-icon` are icon-only (`<i class="fab ...">`), no text. Section #792 in Bottom Panel 2. a11y, lighthouse. All pages except `/virtual_tour.html`
 - [ ] `link-name`: mobile logo `a#T19_menu_title_mobile` has no text. lighthouse. All pages except `/virtual_tour.html`
 - [ ] `link-name`: breadcrumb home link `#SM_breadcrumbs_div > a[href="/"]` has no text. a11y, lighthouse. `/bulletin.html`, `/calendar.html`, `/contact.html`, `/donate.html`, `/visit.html`, `/news/`
 - [ ] `color-contrast` + `target-size`: calendar popover links `a.calendar-popover-trigger` (`a[data-popover-id="tt_*"]`) are low contrast and under 24px. a11y, lighthouse. `/` (contrast and size), `/calendar.html` (size)

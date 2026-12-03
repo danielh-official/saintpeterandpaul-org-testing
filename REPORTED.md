@@ -4,7 +4,7 @@ Issues in native OWS components, reported to OWS through the dev site's design n
 
 ## Layout (shared across pages)
 
-None reported.
+- [ ] `link-name`: footer social icons (Facebook, Instagram) `#COL_72_792_0_1 a.no-style-icon` are icon-only (`<i class="fab ...">`), no text. Section #792 in Bottom Panel 2. a11y, lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-03: native Social Icons component; no label field in the section or Social → Networks
 
 ## `/`
 

@@ -20,11 +20,11 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 
 ## `/`
 
-- [ ] `link-name`: slideshow icons `.mSIcon.mSLink` (slides 1–5) have no text. a11y, lighthouse
-- [ ] `label`: newsletter fields `input[name="name"]`, `input[name="email"]` have no label. a11y, lighthouse
+- [ ] `link-name`: slideshow icons `.mSIcon.mSLink` (slides 1–5) have no text. a11y, lighthouse. **Reported to OWS 2026-12-03, awaiting fix** (native component; anchor can't hold descriptive text)
+- [ ] `label`: newsletter fields `input[name="name"]`, `input[name="email"]` have no label. a11y, lighthouse. **Reported to OWS 2026-12-03, awaiting fix** (native form: no `<label for>`, table layout)
 - [ ] `color-contrast`: button `.btn-769-12` (`#ROW_0_769_1_18 button.btn`). a11y, lighthouse
 - [ ] `frame-title`: `#COL_1_401 > iframe` has no title. a11y, lighthouse
-- [ ] `heading-order`: slideshow `li.slide h3.SM_h` skips a level. lighthouse
+- [ ] `heading-order`: slideshow `li.slide h3.SM_h` skips a level. lighthouse. **Reported to OWS 2026-12-03, awaiting fix** (same component)
 - [ ] `image-size-responsive`: `img#SM_paragraph_l2_i1` served too small. lighthouse
 - [ ] `crawlable-anchors`: `#simple-sm-739 > a.mSButtons` can't be followed by search engines. lighthouse
 
@@ -42,8 +42,8 @@ Only layout issues.
 
 ## `/contact.html`
 
-- [ ] `label`: `input[name="email"]`, `input[name="subject"]`, `textarea[name="comments"]` have no label. a11y, lighthouse
-- [ ] `select-name`: `select.form-control` has no name. a11y, lighthouse
+- [ ] `label`: `input[name="email"]`, `input[name="subject"]`, `textarea[name="comments"]` have no label. a11y, lighthouse. **Reported to OWS 2026-12-03, awaiting fix** (native form: no `<label for>`, table layout)
+- [ ] `select-name`: `select.form-control` has no name. a11y, lighthouse. **Reported to OWS 2026-12-03, awaiting fix** (same native form)
 
 ## `/donate.html`
 

@@ -13,6 +13,7 @@ Issues in native OWS components, reported to OWS through the dev site's design n
 - [ ] `heading-order`: slideshow `li.slide h3.SM_h` skips a level. lighthouse. Reported 2026-12-03: same component
 - [ ] `frame-title`: `#COL_1_401 > iframe` has no title. a11y, lighthouse. Reported 2026-12-03: native Map section #785; no title field in the editor
 - [ ] `image-size-responsive`: `img#SM_paragraph_l2_i1` served too small. lighthouse. Reported 2026-12-03: native Paragraph section #736 serves only a 1× copy; asked OWS for 2× `srcset`
+- [ ] `crawlable-anchors`: `#simple-sm-739 > a.mSButtons` can't be followed by search engines. lighthouse. Reported 2026-12-03: slideshow #739 follow-up; prev/next are `<a>` without `href` (also not keyboard-operable, WCAG 2.1.1); asked for `<button>`s with `aria-label`
 
 ## `/bulletin.html`
 

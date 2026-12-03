@@ -18,7 +18,6 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 ## `/`
 
 - [x] `color-contrast`: button `.btn-769-12` (`#ROW_0_769_1_18 button.btn`). a11y, lighthouse. Fixed 2026-12-03: per-button Custom style #A35A00, white text
-- [ ] `crawlable-anchors`: `#simple-sm-739 > a.mSButtons` can't be followed by search engines. lighthouse
 
 ## `/bulletin.html`
 

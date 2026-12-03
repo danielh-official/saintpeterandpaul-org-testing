@@ -5,6 +5,12 @@ import { pages } from './pages';
 // ponytail: one threshold for all categories; split per category if 90 proves wrong for performance.
 const MIN_SCORE = 90;
 
+// Where an audit points: element selectors, else resource/script URLs. Metric audits (FCP, LCP...) point nowhere.
+function culprits(details: any): string[] {
+  return (details?.items ?? []).flatMap((i: any) =>
+    i.value?.items ? culprits(i.value) : [i.node?.selector ?? i.source?.url ?? i.url].filter(Boolean));
+}
+
 for (const path of pages) {
   test(`${path} Lighthouse scores >= ${MIN_SCORE}`, async ({ baseURL }, testInfo) => {
     test.setTimeout(120_000);
@@ -24,8 +30,12 @@ for (const path of pages) {
         .map(c => {
           const audits = c.auditRefs
             .filter(r => r.weight > 0 && (lhr.audits[r.id].score ?? 1) < 0.9)
-            .map(r => lhr.audits[r.id].id);
-          return `${c.id} ${Math.round((c.score ?? 0) * 100)}: ${audits.join(', ')}`;
+            .map(r => {
+              const audit = lhr.audits[r.id];
+              const items = [...new Set(culprits(audit.details))];
+              return [audit.id, ...items.map((i: string) => `    ${i}`)].join('\n');
+            });
+          return `${c.id} ${Math.round((c.score ?? 0) * 100)}:\n  ${audits.join('\n  ')}`;
         });
       expect(failing).toEqual([]);
     } finally {

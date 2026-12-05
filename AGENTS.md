@@ -17,7 +17,7 @@ After every test run, update `REMEDIATION.md` so it matches that run's failures.
 - When the user says an issue is reported, move its item from `REMEDIATION.md` to the same section of `REPORTED.md`.
 - On each run, a failure already in `REPORTED.md` stays there and is left out of `REMEDIATION.md`. Tick it in `REPORTED.md` once it passes.
 
-The run is done when every failure in the output has a line in `REMEDIATION.md` or `REPORTED.md`.
+Production runs are done when every failure in the output has a line in `REMEDIATION.md` or `REPORTED.md`. Local-mirror runs use `local/REMEDIATION.md` and `local/REPORTED.md` instead; never add local-only results to the production logs.
 
 ## Running tests
 

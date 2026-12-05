@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
-    "test:local": "playwright test --config=playwright.local.config.ts",
-    "preview:local": "node dev-proxy.js"
+    "test:local": "playwright test --config=local/playwright.config.ts",
+    "preview:local": "node local/dev-proxy.mts"
   },
   "keywords": [],
   "type": "commonjs",

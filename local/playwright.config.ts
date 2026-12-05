@@ -1,11 +1,11 @@
 import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
-  testDir: 'tests',
+  testDir: '../tests',
   testMatch: 'a11y.spec.ts',
   use: { baseURL: 'http://127.0.0.1:4173', trace: 'retain-on-failure' },
   webServer: {
-    command: 'node dev-proxy.js',
+    command: 'node dev-proxy.mts',
     url: 'http://127.0.0.1:4173/__ready',
     reuseExistingServer: !process.env.CI,
   },

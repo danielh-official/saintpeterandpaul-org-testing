@@ -6,7 +6,7 @@
 
 ## Not fixed
 
-- `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`
+- `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-05 11:02 AM: native OWS site-wide dependency. Requested upgrade to a supported jQuery release using jQuery Migrate during development, resolve migration warnings across native components, then remove Migrate.
 - `third-party-cookies`, `errors-in-console`, `inspector-issues`: Google reCAPTCHA (`google.com/recaptcha/api2/anchor`) and console errors. lighthouse. `/`, `/contact.html`
 - `first-contentful-paint`, `largest-contentful-paint`: slow paint (performance 30–81). lighthouse. All 8 pages. `speed-index` also fails on every page except `/virtual_tour.html`; `total-blocking-time` additionally fails on `/`. Page-level timings; see the attached Lighthouse HTML report.
 - `html-has-lang`: `html` has no `lang`. a11y, lighthouse

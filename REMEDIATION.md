@@ -9,7 +9,6 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 - [x] `link-name`: empty link `#SM_mirror_related_div > a[href="https://Facebook.com"]`, from the "Facebook.com" entry in Administration → Configuration → Mirror/Related Sites. a11y, lighthouse. All pages except `/virtual_tour.html`
 - [x] `link-name`: mobile logo `a#T19_menu_title_mobile` has no text. lighthouse. All pages except `/virtual_tour.html`. Passes as of 2026-12-05 8:07 AM run
 - [x] `link-name`: breadcrumb home link `#SM_breadcrumbs_div > a[href="/"]` has no text. a11y, lighthouse. `/bulletin.html`, `/calendar.html`, `/contact.html`, `/donate.html`, `/visit.html`, `/news/`. Passes as of 2026-12-05 8:07 AM run
-- [ ] `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`
 - [ ] `third-party-cookies`, `errors-in-console`, `inspector-issues`: Google reCAPTCHA (`google.com/recaptcha/api2/anchor`) and console errors. lighthouse. `/`, `/contact.html`
 - [ ] `first-contentful-paint`, `largest-contentful-paint`: slow paint (performance 30–81). lighthouse. All 8 pages. `speed-index` also fails on every page except `/virtual_tour.html`; `total-blocking-time` additionally fails on `/`. Page-level timings; see the attached Lighthouse HTML report.
 - [x] `agent-accessibility-tree`: clears once the `link-name`, `label`, `select-name`, `aria-*` and `button-name` items are fixed. lighthouse. All pages except `/virtual_tour.html`. Passes as of 2026-12-05 8:07 AM run

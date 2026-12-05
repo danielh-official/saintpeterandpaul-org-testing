@@ -5,6 +5,7 @@ Issues in native OWS components, reported to OWS through the dev site's design n
 ## Layout (shared across pages)
 
 - [x] `link-name`: footer social icons (Facebook, Instagram) `#COL_72_792_0_1 a.no-style-icon` are icon-only (`<i class="fab ...">`), no text. Section #792 in Bottom Panel 2. a11y, lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-03: native Social Icons component; no label field in the section or Social → Networks. Passes as of 2026-12-05 8:07 AM run
+- [ ] `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-05 11:02 AM: native OWS site-wide dependency. Requested upgrade to a supported jQuery release using jQuery Migrate during development, resolve migration warnings across native components, then remove Migrate.
 
 ## Components (shared across some pages)
 

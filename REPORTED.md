@@ -6,6 +6,10 @@ Issues in native OWS components, reported to OWS through the dev site's design n
 
 - [x] `link-name`: footer social icons (Facebook, Instagram) `#COL_72_792_0_1 a.no-style-icon` are icon-only (`<i class="fab ...">`), no text. Section #792 in Bottom Panel 2. a11y, lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-03: native Social Icons component; no label field in the section or Social → Networks. Passes as of 2026-12-05 8:07 AM run
 
+## Components (shared across some pages)
+
+- [ ] `target-size`: calendar popover links `a.calendar-popover-trigger` (`a[data-popover-id="tt_*"]`) are under 24px. a11y. `/`, `/calendar.html`. Reported 2026-12-05 10:29 AM: native Calendar component. Current links render at about 20px high; requested `display: inline-flex; align-items: center; min-height: 24px` for all calendar popover triggers in the component stylesheet.
+
 ## `/`
 
 - [x] `link-name`: slideshow icons `.mSIcon.mSLink` (slides 1–5) have no text. a11y, lighthouse. Reported 2026-12-03: native component; anchor can't hold descriptive text. Passes as of 2026-12-05 8:07 AM run

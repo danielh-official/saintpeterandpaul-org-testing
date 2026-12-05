@@ -14,10 +14,6 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 - [ ] `first-contentful-paint`, `largest-contentful-paint`: slow paint (performance 30–81). lighthouse. All 8 pages. `speed-index` also fails on every page except `/virtual_tour.html`; `total-blocking-time` additionally fails on `/`. Page-level timings; see the attached Lighthouse HTML report.
 - [x] `agent-accessibility-tree`: clears once the `link-name`, `label`, `select-name`, `aria-*` and `button-name` items are fixed. lighthouse. All pages except `/virtual_tour.html`. Passes as of 2026-12-05 8:07 AM run
 
-## Components (shared across some pages)
-
-- [ ] `target-size`: calendar popover links `a.calendar-popover-trigger` (`a[data-popover-id="tt_*"]`) are under 24px. a11y. `/`, `/calendar.html`
-
 ## `/`
 
 - [x] `color-contrast`: button `.btn-769-12` (`#ROW_0_769_1_18 button.btn`). a11y, lighthouse. Fixed 2026-12-03: per-button Custom style #A35A00, white text

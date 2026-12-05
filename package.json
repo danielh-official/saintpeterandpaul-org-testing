@@ -5,14 +5,16 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
+    "test:firefox": "playwright test --config=browsers/firefox/playwright.config.ts",
     "test:local": "playwright test --config=local/playwright.config.ts",
-    "preview:local": "node local/dev-proxy.mts"
+    "preview:local": "node local/dev-proxy.mts",
+    "test:webkit": "playwright test --config=browsers/webkit/playwright.config.ts"
   },
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "lighthouse": "13.6.0"
   }
 }

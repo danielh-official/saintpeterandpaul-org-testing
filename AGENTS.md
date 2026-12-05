@@ -21,7 +21,7 @@ The run is done when every failure in the output has a line in `REMEDIATION.md` 
 
 ## Running tests
 
-- One page: `npx playwright test --project=dev -g " /contact.html (has|Lighthouse)"` (home page: `" / (has|Lighthouse)"`). A filter starting with `^/` matches nothing, because Playwright matches against the full title, file path included.
+- Production, one page: `npm test -- -g " /contact.html (has|Lighthouse)"` (home page: `" / (has|Lighthouse)"`). Local CSS mirror: `npm run preview:local` keeps it available at `http://127.0.0.1:4173`; `npm run test:local -- -g " /contact.html has"` tests one a11y page. A filter starting with `^/` matches nothing, because Playwright matches against the full title, file path included.
 - The GitHub Actions workflow is disabled on GitHub (`gh workflow disable playwright.yml`, 2026-12-03); the file is unchanged. Run tests locally. Re-enable with `gh workflow enable playwright.yml` when the user asks.
 
 ## Working through remediation

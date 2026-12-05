@@ -2,8 +2,6 @@
 
 Last run: 2026-12-05 8:07 AM. Dev site (dev.saintpeterandpaul.org): a11y fails on `/`, `/calendar.html`, and `/virtual_tour.html`; Lighthouse fails on all 8 pages.
 
-Local CSS candidate: 2026-12-05 10:10 AM. `http://127.0.0.1:4173/` mirrors the dev site on each request and injects `.smdc .smdc-feast .calendar-popover-trigger { display: inline-flex; align-items: center; min-height: 24px; }`; the `/` a11y test passes. The dev site is unchanged.
-
 Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on more than one page is under Layout. Issues reported to OWS (native components) are tracked in `REPORTED.md`.
 
 ## Layout (shared across all pages)

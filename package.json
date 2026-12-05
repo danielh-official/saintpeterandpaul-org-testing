@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:local": "playwright test --config=playwright.local.config.ts",
+    "preview:local": "node dev-proxy.js"
   },
   "keywords": [],
   "type": "commonjs",

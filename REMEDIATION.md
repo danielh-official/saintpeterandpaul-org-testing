@@ -1,6 +1,6 @@
 # Remediation
 
-Last run: 2026-12-05 8:07 AM. Dev site (dev.saintpeterandpaul.org): a11y fails on `/`, `/calendar.html`, and `/virtual_tour.html`; Lighthouse fails on all 8 pages.
+Last run: 2026-12-11 1:34 PM. Dev site (dev.saintpeterandpaul.org): a11y fails on `/calendar.html` and `/virtual_tour.html`; Lighthouse fails on all 8 pages (performance everywhere).
 
 Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on more than one page is under Layout. Issues reported to OWS (native components) are tracked in `REPORTED.md`.
 
@@ -10,7 +10,7 @@ Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on mo
 - [x] `link-name`: mobile logo `a#T19_menu_title_mobile` has no text. lighthouse. All pages except `/virtual_tour.html`. Passes as of 2026-12-05 8:07 AM run
 - [x] `link-name`: breadcrumb home link `#SM_breadcrumbs_div > a[href="/"]` has no text. a11y, lighthouse. `/bulletin.html`, `/calendar.html`, `/contact.html`, `/donate.html`, `/visit.html`, `/news/`. Passes as of 2026-12-05 8:07 AM run
 - [ ] `third-party-cookies`, `errors-in-console`, `inspector-issues`: Google reCAPTCHA (`google.com/recaptcha/api2/anchor`) and console errors. lighthouse. `/`, `/contact.html`
-- [ ] `first-contentful-paint`, `largest-contentful-paint`: slow paint (performance 30–81). lighthouse. All 8 pages. `speed-index` also fails on every page except `/virtual_tour.html`; `total-blocking-time` additionally fails on `/`. Page-level timings; see the attached Lighthouse HTML report.
+- [ ] `first-contentful-paint`, `largest-contentful-paint`: slow paint (performance 30–81). lighthouse. All 8 pages (performance 57–82). `speed-index` also fails on every page except `/virtual_tour.html`. `total-blocking-time` on `/` passes as of the 2026-12-11 1:34 PM run. Page-level timings; see the attached Lighthouse HTML report.
 - [x] `agent-accessibility-tree`: clears once the `link-name`, `label`, `select-name`, `aria-*` and `button-name` items are fixed. lighthouse. All pages except `/virtual_tour.html`. Passes as of 2026-12-05 8:07 AM run
 
 ## `/`
@@ -23,6 +23,7 @@ Only layout issues.
 
 ## `/calendar.html`
 
+- [ ] `color-contrast`: today's date link `a[aria-current="date"]` in the calendar. a11y. New in the 2026-12-11 1:34 PM run
 - [x] `aria-allowed-attr`: `nav.ec-view-selector > a` (incl. `.active`, `a[data-ec-view="day"]`) uses unsupported ARIA attributes. a11y, lighthouse. Passes as of 2026-12-05 8:07 AM run
 - [x] `aria-required-children`: `nav.ec-view-selector` is missing required children. a11y, lighthouse. Passes as of 2026-12-05 8:07 AM run
 - [x] `button-name`: search button `.input-group-append > button.btn-outline-secondary` has no name. a11y, lighthouse. Passes as of 2026-12-05 8:07 AM run

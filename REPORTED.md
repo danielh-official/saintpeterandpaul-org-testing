@@ -5,11 +5,11 @@ Issues in native OWS components, reported to OWS through the dev site's design n
 ## Layout (shared across pages)
 
 - [x] `link-name`: footer social icons (Facebook, Instagram) `#COL_72_792_0_1 a.no-style-icon` are icon-only (`<i class="fab ...">`), no text. Section #792 in Bottom Panel 2. a11y, lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-03: native Social Icons component; no label field in the section or Social → Networks. Passes as of 2026-12-05 8:07 AM run
-- [ ] `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-05 11:02 AM: native OWS site-wide dependency. Requested upgrade to a supported jQuery release using jQuery Migrate during development, resolve migration warnings across native components, then remove Migrate.
+- [x] `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-05 11:02 AM: native OWS site-wide dependency. Requested upgrade to a supported jQuery release using jQuery Migrate during development, resolve migration warnings across native components, then remove Migrate. Passes as of 2026-12-11 1:34 PM run
 
 ## Components (shared across some pages)
 
-- [ ] `target-size`: calendar popover links `a.calendar-popover-trigger` (`a[data-popover-id="tt_*"]`) are under 24px. a11y. `/`, `/calendar.html`. Reported 2026-12-05 10:29 AM: native Calendar component. Current links render at about 20px high; requested `display: inline-flex; align-items: center; min-height: 24px` for all calendar popover triggers in the component stylesheet.
+- [x] `target-size`: calendar popover links `a.calendar-popover-trigger` (`a[data-popover-id="tt_*"]`) are under 24px. a11y. `/`, `/calendar.html`. Reported 2026-12-05 10:29 AM: native Calendar component. Current links render at about 20px high; requested `display: inline-flex; align-items: center; min-height: 24px` for all calendar popover triggers in the component stylesheet. Passes as of 2026-12-11 1:34 PM run
 
 ## `/`
 
@@ -26,7 +26,7 @@ None reported.
 
 ## `/calendar.html`
 
-- [ ] `image-size-responsive`: `img.ec_fasting-icon` served too small. lighthouse. Reported 2026-12-03: same 1×-only image resizing (included in the #736 note)
+- [x] `image-size-responsive`: `img.ec_fasting-icon` served too small. lighthouse. Reported 2026-12-03: same 1×-only image resizing (included in the #736 note). Passes as of 2026-12-11 1:34 PM run
 
 ## `/contact.html`
 
@@ -39,7 +39,7 @@ None reported.
 
 ## `/visit.html`
 
-- [ ] `image-size-responsive`: `div > div > div > img` served too small. lighthouse. Reported 2026-12-03: same 1×-only image resizing (included in the #736 note)
+- [x] `image-size-responsive`: `div > div > div > img` served too small. lighthouse. Reported 2026-12-03: same 1×-only image resizing (included in the #736 note). Passes as of 2026-12-11 1:34 PM run
 
 ## `/virtual_tour.html`
 

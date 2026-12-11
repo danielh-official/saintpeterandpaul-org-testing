@@ -6,6 +6,7 @@ Issues in native OWS components, reported to OWS through the dev site's design n
 
 - [x] `link-name`: footer social icons (Facebook, Instagram) `#COL_72_792_0_1 a.no-style-icon` are icon-only (`<i class="fab ...">`), no text. Section #792 in Bottom Panel 2. a11y, lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-03: native Social Icons component; no label field in the section or Social → Networks. Passes as of 2026-12-05 8:07 AM run
 - [x] `deprecations`: jQuery 1.12.4 `https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js`. lighthouse. All pages except `/virtual_tour.html`. Reported 2026-12-05 11:02 AM: native OWS site-wide dependency. Requested upgrade to a supported jQuery release using jQuery Migrate during development, resolve migration warnings across native components, then remove Migrate. Passes as of 2026-12-11 1:34 PM run
+- [ ] G201 (WCAG 3.2.5): links with `target="_blank"` (menu items such as `a#navic_subpage_menu_item[href*="orthodox360"]`, buttons, editor content links) give screen readers no new-tab warning. manual (no axe/Lighthouse rule). All pages. Reported 2026-12-11 2:16 PM: requested a visually hidden `<span class="sr-only"> (opens in new tab)</span>` on every component-rendered `target="_blank"` link without an `aria-label`. Interim: Site Manager custom CSS adds `content:"" / " (opens in new tab)"` to the arrow-icon rule; remove it once OWS ships this to avoid a double announcement. Verify manually
 
 ## Components (shared across some pages)
 

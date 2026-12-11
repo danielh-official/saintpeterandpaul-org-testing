@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
+    "test:ui": "playwright test --ui",
     "test:firefox": "playwright test --config=browsers/firefox/playwright.config.ts",
     "test:local": "playwright test --config=local/playwright.config.ts",
     "preview:local": "node local/dev-proxy.mts",

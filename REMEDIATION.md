@@ -44,7 +44,6 @@ Only layout issues.
 
 ## `/virtual_tour.html`
 
-- [ ] `html-has-lang`: `html` has no `lang`. a11y, lighthouse
 - [ ] `meta-viewport`: `meta[name="viewport"]` disables zoom. a11y, lighthouse
 - [x] `is-on-https`: loads `http://orthodox360.com/tours/ocasrnj/` over http. lighthouse. Passes as of 2026-12-05 8:07 AM run
 - [ ] `deprecations`: `orthodox360.com/.../KolorTools.min.js` (third-party tour). lighthouse

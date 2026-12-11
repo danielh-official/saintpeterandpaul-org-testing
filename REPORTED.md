@@ -43,7 +43,7 @@ None reported.
 
 ## `/virtual_tour.html`
 
-None reported.
+- [ ] `html-has-lang`: `html` has no `lang`. a11y, lighthouse. Reported 2026-12-11 2:03 PM to Orthodox 360 (the page redirects to their hosted tour, https://www.orthodox360.com/tours/ocasrnj/): requested `lang="en"` on `<html>`.
 
 ## `/news/`
 

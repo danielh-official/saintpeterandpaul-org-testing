@@ -1,6 +1,6 @@
 # Remediation
 
-Last run: 2026-12-18 5:48 PM (`/calendar.html` only); earlier 2026-12-18 5:10 PM (original 8 pages) and 2026-12-18 5:31 PM (7 pages added: `/about`, `/history`, `/podcasts`, `/youtube`, `/readings`, `/search/`, `/2026`). Dev site (dev.saintpeterandpaul.org): a11y fails on `/virtual_tour.html`, `/history`, `/podcasts` and `/youtube`; Lighthouse fails on all 15 pages (performance everywhere).
+Last run: 2026-12-18 6:53 PM (`/history` only); earlier 2026-12-18 5:48 PM (`/calendar.html` only), 2026-12-18 5:10 PM (original 8 pages) and 2026-12-18 5:31 PM (7 pages added: `/about`, `/history`, `/podcasts`, `/youtube`, `/readings`, `/search/`, `/2026`). Dev site (dev.saintpeterandpaul.org): a11y fails on `/virtual_tour.html`, `/podcasts` and `/youtube`; Lighthouse fails on all 15 pages (performance everywhere).
 
 Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on more than one page is under Layout. Issues reported to OWS (native components) are tracked in `REPORTED.md`.
 
@@ -58,7 +58,7 @@ Only layout issues.
 
 ## `/history`
 
-- [ ] `image-alt`: 25 images in the history Paragraph section (`#COL_14_1 .PARAGRAPH_TEXT img`, e.g. `img[width="193"]`, `p:nth-child(4) > img:nth-child(2)`, `center > img`) have no alt text. a11y, lighthouse (SEO 89). New in the 2026-12-18 5:31 PM run
+- [x] `image-alt`: 25 images in the history Paragraph section (`#COL_14_1 .PARAGRAPH_TEXT img`, e.g. `img[width="193"]`, `p:nth-child(4) > img:nth-child(2)`, `center > img`) have no alt text. a11y, lighthouse (SEO 89). New in the 2026-12-18 5:31 PM run. Passes as of 2026-12-18 6:53 PM run (descriptive alt text added in Site Manager)
 
 ## `/podcasts`
 

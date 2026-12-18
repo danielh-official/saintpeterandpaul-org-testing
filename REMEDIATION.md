@@ -62,7 +62,7 @@ Only layout issues.
 
 ## `/podcasts`
 
-- [ ] `link-name`: link `p:nth-child(2) > a[rel="noopener"][target="_blank"]` (`#SM_paragraph_l1_txt .PARAGRAPH_TEXT > p > a`) has no text. a11y, lighthouse (`agent-accessibility-tree`, agentic-browsing 50). New in the 2026-12-18 5:31 PM run
+- [x] `link-name`: link `p:nth-child(2) > a[rel="noopener"][target="_blank"]` (`#SM_paragraph_l1_txt .PARAGRAPH_TEXT > p > a`) has no text. a11y, lighthouse (`agent-accessibility-tree`, agentic-browsing 50). New in the 2026-12-18 5:31 PM run. Fixed 2026-12-18: alt text added to the linked image. Passes as of 2026-12-18 5:40 PM run
 
 ## `/youtube`
 

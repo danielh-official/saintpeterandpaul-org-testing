@@ -1,6 +1,6 @@
 # Remediation
 
-Last run: 2026-12-18 5:10 PM (original 8 pages) and 2026-12-18 5:31 PM (7 pages added: `/about`, `/history`, `/podcasts`, `/youtube`, `/readings`, `/search/`, `/2026`). Dev site (dev.saintpeterandpaul.org): a11y fails on `/calendar.html`, `/virtual_tour.html`, `/history`, `/podcasts` and `/youtube`; Lighthouse fails on all 15 pages (performance everywhere).
+Last run: 2026-12-18 5:48 PM (`/calendar.html` only); earlier 2026-12-18 5:10 PM (original 8 pages) and 2026-12-18 5:31 PM (7 pages added: `/about`, `/history`, `/podcasts`, `/youtube`, `/readings`, `/search/`, `/2026`). Dev site (dev.saintpeterandpaul.org): a11y fails on `/virtual_tour.html`, `/history`, `/podcasts` and `/youtube`; Lighthouse fails on all 15 pages (performance everywhere).
 
 Elements are CSS selectors from axe (a11y) or Lighthouse. Anything failing on more than one page is under Layout. Issues reported to OWS (native components) are tracked in `REPORTED.md`.
 
@@ -23,7 +23,7 @@ Only layout issues.
 
 ## `/calendar.html`
 
-- [ ] `color-contrast`: today's date link `a[aria-current="date"]` in the calendar. a11y. New in the 2026-12-11 1:34 PM run; still failing 2026-12-18 5:10 PM
+- [x] `color-contrast`: today's date link `a[aria-current="date"]` in the calendar. a11y. New in the 2026-12-11 1:34 PM run. Fixed 2026-12-18: `.ec-day-number` background darkened to #0062cc (white text, about 5.9:1). Passes as of 2026-12-18 5:48 PM run
 - [x] `aria-allowed-attr`: `nav.ec-view-selector > a` (incl. `.active`, `a[data-ec-view="day"]`) uses unsupported ARIA attributes. a11y, lighthouse. Passes as of 2026-12-05 8:07 AM run
 - [x] `aria-required-children`: `nav.ec-view-selector` is missing required children. a11y, lighthouse. Passes as of 2026-12-05 8:07 AM run
 - [x] `button-name`: search button `.input-group-append > button.btn-outline-secondary` has no name. a11y, lighthouse. Passes as of 2026-12-05 8:07 AM run
